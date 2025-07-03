@@ -14,4 +14,4 @@ I created this as a realistic compact pneumatic pick and place machine.
 [HSAM Files](https://github.com/tonyb-automation/Automation-Models/tree/main/HSAM)
 <br/>
 I create the HSAM design in a week to be the example for a seminar I presented on System Design.  It is a realistic design featuring a robot, PLC, and pneumatics. <br/>
-I have included the slides I created.  The slides are an outline of my presentation; they do not include many of the details. <br/>
+I have included the slides I created.  The slides are an outline of my presentation; they do not include all of the details. <br/>
