@@ -15,3 +15,4 @@ I created this as a realistic compact pneumatic pick and place machine.
 <br/>
 I create the HSAM design in a week to be the example for a seminar I presented on System Design.  It is a realistic design featuring a robot, PLC, and pneumatics. <br/>
 I have included the slides I created.  The slides are an outline of my presentation; they do not include most of the details. <br/>
+Since I was asked to discuss robots and PLCs, the presentation concentrates on these aspects of the overall design. <br/>
